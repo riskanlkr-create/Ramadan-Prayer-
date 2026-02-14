@@ -1,0 +1,7 @@
+{
+  "name": "Ramadan Prayer & Azhan Sri Lanka",
+  "description": "Comprehensive Islamic prayer companion for Sri Lanka with official SLJU times, automated Azhan audio, and animated Ramadan themes.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
